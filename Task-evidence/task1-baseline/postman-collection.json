@@ -1,0 +1,105 @@
+{
+  "info": {
+    "_postman_id": "97adabaf-6326-413e-a396-f8c4838a3849",
+    "name": "Task 1 – Baseline API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53628372",
+    "_collection_link": "https://go.postman.co/collection/53628372-97adabaf-6326-413e-a396-f8c4838a3849?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET Stablecoins list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/stablecoins/list?limit=10&page=1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "stablecoins",
+            "list"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "10"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Stablecoins details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/stablecoins/detail?communityId=USDC",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "stablecoins",
+            "detail"
+          ],
+          "query": [
+            {
+              "key": "communityId",
+              "value": "USDC"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Top gaining projects",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/stablecoins/top-growth",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "stablecoins",
+            "top-growth"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Most talked about projects",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/stablecoins/most-talked",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "stablecoins",
+            "most-talked"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
